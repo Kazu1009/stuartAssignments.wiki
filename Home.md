@@ -6,6 +6,10 @@ Coding this API I remebered why TDD is a big YES as even a small project like th
 
 One thing I wish I had more time for is all the DB related stuff, instead of directly quering my local database I should have used Sequelize, same time adding constrains to the initdb.sql file. Another important point is to better validate data coming from the user with mappers instead of directly using it to call my services.
 
+A different approach I could have taken is to use an Event driven architecture where REST calls only trigger some event producers and the different app modules (in this case Couriers and Packages) consumes them to update the affected courier/package. This could help if we need to switch to a microservice architecture easier to scale when processing multiple calls.  
+
+The last main improves I could add to the tool is an authentication middleware to avoid processing calls coming from unauthorized Clients, and add a /info endpoint to list the available calls of the API. Regarding the comments I tried to use self explanatory Classes, attributes and methods but some comments to inrease SonarQube comment density :^P
+
 Regarding the output schema for this API I whould suggest to add an "expand" flag to indicate if we want to retrieve nested objects as an Id or the full JSON object, here's an example:
 
   - We call GET /packages with no expand flags. Result is:
