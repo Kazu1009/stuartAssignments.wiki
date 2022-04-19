@@ -3,6 +3,7 @@ Welcome to the stuartAssignments wiki!
 First of all I thank you for your time reviewing my code. To run this application please read [Readme.MD](https://github.com/Kazu1009/stuartAssignments/blob/main/Readme.md) file.
 
 Coding this API I remebered why TDD is a big YES as even a small project like this has it's bugs that can be avoided if we write tests before coding :^)
+
 One thing I wish I had more time for is all the DB related stuff, instead of directly quering my local database I should have used Sequelize, same time adding constrains to the initdb.sql file. Another important point is to better validate data coming from the user with mappers instead of directly using it to call my services.
 
 Regarding the output schema for this API I whould suggest to add an "expand" flag to indicate if we want to retrieve nested objects as an Id or the full JSON object, here's an example:
